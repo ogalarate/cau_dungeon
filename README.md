@@ -1,35 +1,45 @@
-# CAU Campus Quest — C++ gameplay build
+# CAU Campus Quest
 
-This version sends movement, collision, building entry, stairs, NPC and landmark interactions, and quest progress to `game.cpp`, compiled to WebAssembly. The HTML/JavaScript still handles the browser, keyboard/touch input, Canvas drawing, and interface. That is normal for a C++ game running in a web browser.
+Explore a pixel-art version of the Central Asian University campus, visit buildings, talk to people, and complete campus quests.
 
-## Play it
+## Play online
 
-The compiled browser files are included in `build/`, so Emscripten is not needed just to play.
+[Play CAU Campus Quest](https://cau-dungeon2026.onrender.com/)
 
-1. Open a terminal in this folder.
-2. Start a local web server:
+## How to play
 
+- **Move:** WASD or arrow keys
+- **Run:** Shift
+- **Interact:** E
+- **Open the map:** M
+- **Skip ahead two hours:** T
+- **Touch screens:** Use the on-screen buttons
+
+Follow the quest and hint in the top-left corner. Walk near a person, building, or landmark and press **E** when an interaction prompt appears.
+
+## Run it on your computer
+
+1. Download and extract this repository.
+2. Open a terminal in the folder containing `index.html`.
+3. Start a local web server:
+
+   **Windows**
+   ```bash
+   py -m http.server 8000
+   ```
+
+   **macOS or Linux**
    ```bash
    python3 -m http.server 8000
    ```
 
-3. Open <http://localhost:8000> in your browser.
-4. To stop the server, return to the terminal and press `Ctrl+C`.
+4. Open <http://localhost:8000> in your browser.
+5. To stop the server, return to the terminal and press **Ctrl+C**.
 
-Use **WASD** or the arrow keys to move, **Shift** to run, **E** to interact, and **M** to open the map. The on-screen controls work on touch screens.
+The game needs to be opened through a local web server so the browser can load its WebAssembly files.
 
-## Rebuild after changing `game.cpp`
+## About the project
 
-Install and activate the Emscripten SDK first. Then run:
+The gameplay rules are written in C++ and compiled to WebAssembly. The browser page uses JavaScript for controls, drawing, and the interface.
 
-```bash
-./build.sh
-```
-
-The script replaces `build/cau.js` and `build/cau.wasm`. Refresh the browser page after rebuilding.
-
-## Deploy to Render
-
-Create a **Static Site** for this folder. The prebuilt `build/` files are included, so the static site does not need to compile C++. Set the publish directory to the project folder (`.`) and leave the build command empty. The browser loads `index.html`, which loads the generated JavaScript loader and WebAssembly file from `build/`.
-
-If you change `game.cpp`, rebuild with Emscripten before deploying the updated files.
+This is a prototype, and some building interiors are simplified.
