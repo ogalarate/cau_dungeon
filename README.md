@@ -42,7 +42,7 @@ The game needs to be opened through a local web server so the browser can load i
 ## Team
 - [@ogalarate](https://github.com/ogalarate) — 260373 Lead Programmer
 - [@difoldik](https://github.com/difoldik) — 260356 Documentation and Presentation Lead
-- [@username3](https://github.com/username3) — 260353 Content and Data Lead, Tester
+- [umurodov686-commits](https://github.com/umurodov686-commits) — 260353 Content and Data Lead, Tester
 
 The gameplay rules are written in C++ and compiled to WebAssembly. The browser page uses JavaScript for controls, drawing, and the interface.
 
