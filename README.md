@@ -39,6 +39,10 @@ Follow the quest and hint in the top-left corner. Walk near a person, building, 
 The game needs to be opened through a local web server so the browser can load its WebAssembly files.
 
 ## About the project
+## Team
+- [@ogalarate](https://github.com/ogalarate) — 260373 Lead Programmer
+- [@difoldik](https://github.com/difoldik) — 260356 Documentation and Presentation Lead
+- [@username3](https://github.com/username3) — 260353 Content and Data Lead, Tester
 
 The gameplay rules are written in C++ and compiled to WebAssembly. The browser page uses JavaScript for controls, drawing, and the interface.
 
